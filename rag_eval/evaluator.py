@@ -1,5 +1,6 @@
-import litellm
 import json
+
+import litellm
 
 EVAL_PROMPT = """You are an impartial judge evaluating a RAG (Retrieval-Augmented Generation) response.
 You will be given the User's Question, the Retrieved Context, and the AI's Answer.
@@ -31,5 +32,5 @@ def evaluate_rag(question: str, context: str, answer: str, model: str = "gpt-4o-
     
     try:
         return json.loads(response.choices[0].message.content)
-    except Exception as e:
+    except Exception as e:  # noqa: BLE001
         return {"error": f"Failed to parse eval: {e}"}

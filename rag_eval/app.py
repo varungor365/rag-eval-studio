@@ -1,5 +1,6 @@
-import streamlit as st
 import pandas as pd
+import streamlit as st
+
 from rag_eval.evaluator import evaluate_rag
 
 st.set_page_config(page_title="RAG Eval Studio", page_icon="📊", layout="wide")

@@ -1,7 +1,8 @@
-import pytest
-from unittest.mock import patch, MagicMock
-from rag_eval.evaluator import evaluate_rag
 import json
+from unittest.mock import MagicMock, patch
+
+from rag_eval.evaluator import evaluate_rag
+
 
 @patch("rag_eval.evaluator.litellm.completion")
 def test_evaluate_rag(mock_completion):
