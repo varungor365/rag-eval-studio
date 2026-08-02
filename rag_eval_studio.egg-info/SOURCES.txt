@@ -1,0 +1,13 @@
+LICENSE
+README.md
+pyproject.toml
+rag_eval/__init__.py
+rag_eval/app.py
+rag_eval/evaluator.py
+rag_eval_studio.egg-info/PKG-INFO
+rag_eval_studio.egg-info/SOURCES.txt
+rag_eval_studio.egg-info/dependency_links.txt
+rag_eval_studio.egg-info/entry_points.txt
+rag_eval_studio.egg-info/requires.txt
+rag_eval_studio.egg-info/top_level.txt
+tests/test_evaluator.py

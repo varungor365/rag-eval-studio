@@ -1,0 +1,40 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "rag-eval-studio"
+version = "1.0.0"
+description = "📊 A lightweight UI to evaluate RAG pipelines and compare LLM responses side-by-side."
+readme = "README.md"
+license = { text = "MIT" }
+authors = [{ name = "Varun Ruhella" }]
+keywords = ["ai", "rag", "evaluation", "llm", "streamlit", "metrics"]
+classifiers = [
+    "Development Status :: 5 - Production/Stable",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: OS Independent",
+    "Programming Language :: Python :: 3",
+]
+requires-python = ">=3.9"
+dependencies = [
+    "streamlit>=1.25.0",
+    "pandas>=2.0.0",
+    "litellm"
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=7.0",
+    "pytest-cov>=4.0",
+    "black>=23.0",
+    "ruff>=0.1.0",
+]
+
+[project.scripts]
+rageval = "rag_eval.app:run"
+
+[project.urls]
+Homepage = "https://github.com/varungor365/rag-eval-studio"
+Repository = "https://github.com/varungor365/rag-eval-studio"

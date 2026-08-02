@@ -1,0 +1,2 @@
+[console_scripts]
+rageval = rag_eval.app:run

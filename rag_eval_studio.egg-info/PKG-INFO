@@ -1,0 +1,87 @@
+Metadata-Version: 2.4
+Name: rag-eval-studio
+Version: 1.0.0
+Summary: 📊 A lightweight UI to evaluate RAG pipelines and compare LLM responses side-by-side.
+Author: Varun Ruhella
+License: MIT
+Project-URL: Homepage, https://github.com/varungor365/rag-eval-studio
+Project-URL: Repository, https://github.com/varungor365/rag-eval-studio
+Keywords: ai,rag,evaluation,llm,streamlit,metrics
+Classifier: Development Status :: 5 - Production/Stable
+Classifier: Intended Audience :: Developers
+Classifier: License :: OSI Approved :: MIT License
+Classifier: Operating System :: OS Independent
+Classifier: Programming Language :: Python :: 3
+Requires-Python: >=3.9
+Description-Content-Type: text/markdown
+License-File: LICENSE
+Requires-Dist: streamlit>=1.25.0
+Requires-Dist: pandas>=2.0.0
+Requires-Dist: litellm
+Provides-Extra: dev
+Requires-Dist: pytest>=7.0; extra == "dev"
+Requires-Dist: pytest-cov>=4.0; extra == "dev"
+Requires-Dist: black>=23.0; extra == "dev"
+Requires-Dist: ruff>=0.1.0; extra == "dev"
+Dynamic: license-file
+
+<div align="center">
+
+# 📊 rag-eval-studio
+
+**A lightweight UI to evaluate RAG pipelines and compare LLM responses side-by-side.**
+
+[![PyPI version](https://badge.fury.io/py/rag-eval-studio.svg)](https://badge.fury.io/py/rag-eval-studio)
+[![Python 3.9+](https://img.shields.io/badge/python-3.9+-blue.svg)](https://www.python.org/downloads/)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
+
+<br/>
+
+</div>
+
+---
+
+## ✨ Why this exists
+
+Building a Retrieval-Augmented Generation (RAG) pipeline is easy. Figuring out if it is actually good is hard. You need to know if the context retrieved actually answers the question, and if the LLM hallucinated outside of that context.
+
+**rag-eval-studio** provides a fast, local Streamlit dashboard where you can paste your RAG inputs and outputs, and use "LLM-as-a-judge" (powered by `litellm`) to grade the response on Context Relevance, Groundedness, and Answer Relevance.
+
+### Features
+- 📈 **Standard Metrics:** Grades on a 1-5 scale for Groundedness, Context Relevance, and Answer Relevance.
+- 🎨 **Beautiful UI:** Powered by Streamlit and Pandas for clean data visualization.
+- 🧠 **Bring Your Own Judge:** Use any LLM supported by `litellm` (OpenAI, Anthropic, local Ollama) as the evaluator.
+
+---
+
+## 🚀 Quickstart
+
+### Install
+```bash
+pip install rag-eval-studio
+```
+
+### Usage
+
+Set your API key (if using a cloud provider for the judge):
+```bash
+export OPENAI_API_KEY="sk-..."
+```
+
+Run the Streamlit studio:
+```bash
+streamlit run rag_eval/app.py
+```
+*(Or use the `rageval` entry point if installed globally!)*
+
+---
+
+## 🤖 AI Agent Context
+
+See [CLAUDE.md](CLAUDE.md) for contribution guidelines.
+
+---
+
+## 📄 License
+
+MIT © Varun Ruhella. See [LICENSE](LICENSE) for details.
