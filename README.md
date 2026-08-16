@@ -58,3 +58,11 @@ See [CLAUDE.md](CLAUDE.md) for contribution guidelines.
 ## 📄 License
 
 MIT © Varun Ruhella. See [LICENSE](LICENSE) for details.
+
+## Who this is for
+
+RAG Eval Studio helps engineers compare retrieval-augmented generation pipelines, inspect retrieved context, and evaluate LLM answers side by side. It is a practical starting point for RAG experiments, regression checks, and prompt-quality review.
+
+## Why star this repository
+
+Star this project if you work on retrieval-augmented generation, LLM evaluation, vector search, or reproducible AI application testing.
