@@ -49,6 +49,10 @@ streamlit run rag_eval/app.py
 
 ---
 
+## ⚠️ Evaluation limitations
+
+The scores are heuristic judgments produced by the selected model and can vary across runs, prompts, providers, and retrieved context. Use this studio for exploratory comparisons and regression checks, not as a replacement for labeled test sets, human review, or production monitoring. Do not upload confidential data to a hosted judge unless your provider and organization permit it.
+
 ## 🤖 AI Agent Context
 
 See [CLAUDE.md](CLAUDE.md) for contribution guidelines.
